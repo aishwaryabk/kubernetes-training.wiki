@@ -1,12 +1,13 @@
 The current SERT script needs to be enhanced as the need to install some tools when testing v3.5.5.
 
-**Internal validating CASE bundle airgap**
-epic for 3.5.5 release
-_steps_
-•	have clusters, configure storage class, install needed applications including casectl and cloudctl latest versions
-       * 	casectl>1.6.1, cloudctl>3.4.2, podman/docker, skopeo>=1.0.0 
-•	Install docker or podman
-           ` sudo yum check-update`
+**Internal validating CASE bundle airgap**       
+epic for 3.5.5 release         
+_steps_ :-         
+•	have clusters, configure storage class, install needed applications including casectl and cloudctl latest versions         
+       casectl>1.6.1, cloudctl>3.4.2, podman/docker, skopeo>=1.0.0 
+
+•	Install docker or podman      
+           ` sudo yum check-update`    
             `sudo yum install docker`
 
 •	Install skopeo
