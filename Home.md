@@ -43,6 +43,7 @@ _steps_ :-
       cluster nodes will reboot, image content source policy is created         
 	
 	`cloudctl case launch --case $HOME/${CASE_ARCHIVE} --inventory ${CASE_INVENTORY_SETUP} --action configure-creds-airgap --namespace ${NAMESPACE} --args "--registry ${LOCAL_DOCKER_REGISTRY} --user ${LOCAL_DOCKER_USER} --pass ${LOCAL_DOCKER_PASSWORD}" -t 1`     
+
 `cloudctl case launch --case $HOME/${CASE_ARCHIVE} --inventory ${CASE_INVENTORY_SETUP} --action configure-cluster-airgap --namespace ${NAMESPACE} --args "--registry ${LOCAL_DOCKER_REGISTRY} --user ${LOCAL_DOCKER_USER} --pass ${LOCAL_DOCKER_PASSWORD}  --inputDir $HOME/offline" -t 1`     
 
 
